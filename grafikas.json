@@ -37,7 +37,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -98,139 +98,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "Tarptautinis mėgėjų teatrų festivalis „Maskaradas“",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tarptautinis-megeju-teatru-festivalis-maskaradas-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Festivaliai"
-    },
-    {
-      "title": "VELNIOP TAI. JUDU TOLYN. | Kvėpavimo dirbtuvės Kaune",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/velniop-tai-judu-tolyn-kvepavimo-dirbtuves-kaune-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Edukaciniai"
-    },
-    {
-      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Juozui Grušui – 125",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/juozui-grusui-125-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Šiltos Kalėdos Raudondvario pilyje: minkštų filco žaisliukų dirbtuvės visai šeimai",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/siltos-kaledos-raudondvario-pilyje-minkstu-filco-zaisliuku-dirbtuves-visai-seimai-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "KKC „Suktinis“ 90-mečio koncertas „Esi man kaip žibintas…“",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kkc-suktinis-90-mecio-koncertas-esi-man-kaip-zibintas-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Spektaklis AKMENYS JO KIŠENĖSE | rež. G. Padegimas",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-akmenys-jo-kisenese-rez-g-padegimas-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Urtės Jasenkos performansas „Tai, kas žiūri atgal“ – Lietuvos banko rūmuose",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/urtes-jasenkos-performansas-tai-kas-ziuri-atgal-lietuvos-banko-rumuose-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Folkloro ansamblio „Gilė“ koncertas „Advento belaukiant“",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/folkloro-ansamblio-gile-koncertas-advento-belaukiant-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Tarpukario inteligentija. Svečiuose pas pulkininką D. Grabį | Ekskursija-viešnagė | 11.28",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tarpukario-inteligentija-sveciuose-pas-pulkininka-d-grabi-ekskursija-viesnage-11-28-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "KAUNO STYGINIŲ KVARTETUI – 45",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kauno-styginiu-kvartetui-45-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Ašis – parodos „Kitybės kartografijos“ performansų programa",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/asis-parodos-kitybes-kartografijos-performansu-programa-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Domino teatro Premjera „Urvinis žmogus“",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-urvinis-zmogus-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "MOUNTAINSIDE 30-metis ir naujo singlo pristatymas + SHARMANS, ANDAJA",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/mountainside-30-metis-ir-naujo-singlo-pristatymas-sharmans-andaja-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Impro džemas (komedijos vakaras)",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/impro-dzemas-komedijos-vakaras-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "BALTA VASARA 4",
-      "date": "2026-11-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/balta-vasara-4-2026-11-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Nemokamas muziejaus lankymas sekmadienį (11.29)",
-      "date": "2026-11-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nemokamas-muziejaus-lankymas-sekmadieni-11-29-2026-11-29",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Spektaklis vaikams DINGĘS KOMPASAS",
-      "date": "2026-11-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-vaikams-dinges-kompasas-2026-11-29",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "VAIKŲ MUZIKOS DIENA 2026",
-      "date": "2026-11-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vaiku-muzikos-diena-2026-2026-11-29",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
     {
       "title": "Ekskursija su kuratore XIII Lietuvos medalių trienalės parodoje",
       "date": "2026-11-29",
@@ -589,6 +456,13 @@
       "category": "Šventės"
     },
     {
+      "title": "DONATAS PETREIKIS: WHERE I BELONG",
+      "date": "2026-12-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/donatas-petreikis-where-i-belong-2026-12-06",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Videokaukas Romuvoje: „Įspėjantis pranešimas“ (2002)",
       "date": "2026-12-06",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/videokaukas-romuvoje-ispejantis-pranesimas-2002-2026-12-06",
@@ -797,6 +671,132 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/seimu-sestadienis-muziejuje-kaledines-dirbtuveles-2026-12-12",
       "source": "Kaunas Pilnas",
       "category": "Šventės"
+    },
+    {
+      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "SEPTINTASIS RESPUBLIKINIS SUTARTINIŲ FESTIVALIS „SESĖ SODŲ SODINA“",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/septintasis-respublikinis-sutartiniu-festivalis-sese-sodu-sodina-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Festivaliai"
+    },
+    {
+      "title": "Rokas Kašėta – Dzūkiškas trio",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/rokas-kaseta-dzukiskas-trio-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Kalėdinio vainiko dirbtuvės",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
+      "title": "Pasaka suaugusiems PITERIS PENAS | rež. Karolis Zajauskas",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/pasaka-suaugusiems-piteris-penas-rez-karolis-zajauskas-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "LELIUMAI: pas pranciškonus. Adventinė ekskursija",
+      "date": "2026-12-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/leliumai-pas-pranciskonus-adventine-ekskursija-2026-12-13",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "DOMINO teatro miuziklas „Paryžiaus Katedra“",
+      "date": "2026-12-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-miuziklas-paryziaus-katedra-2026-12-13",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Kalėdinio vainiko dirbtuvės",
+      "date": "2026-12-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-13",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
+      "title": "TYRI ATSPINDŽIAI",
+      "date": "2026-12-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tyri-atspindziai-2026-12-13",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Grupės DRAUGAI koncertas",
+      "date": "2026-12-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-draugai-koncertas-2026-12-13",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "DOMINO teatro komedija „Urvinis žmogus“ vaidina Paulius Valaskevičius",
+      "date": "2026-12-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-urvinis-zmogus-vaidina-paulius-valaskevicius-2026-12-15",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "VAKARAS TYLUS",
+      "date": "2026-12-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vakaras-tylus-2026-12-15",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "TRENKSMO TAURĖ 2026",
+      "date": "2026-12-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/trenksmo-taure-2026-2026-12-15",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Juokingos Kalėdos | Improvizacijos šou",
+      "date": "2026-12-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/juokingos-kaledos-improvizacijos-sou-2026-12-16",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
+      "title": "Koncertas  „WHITE & BLACK. Millennium Hits“",
+      "date": "2026-12-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-white-black-millennium-hits-2026-12-16",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "Deimantų edukacija",
+      "date": "2026-12-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2026-12-16",
+      "source": "Kaunas Pilnas",
+      "category": "Edukaciniai"
+    },
+    {
+      "title": "Beatos Nicholson knygos „Valgyk ir žydėk“ pristatymas",
+      "date": "2026-12-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/beatos-nicholson-knygos-valgyk-ir-zydek-pristatymas-2026-12-17",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
+    },
+    {
+      "title": "Istorijų dovanos. „Literatūros savaitės“ klubo V sezono 3 susitikimas",
+      "date": "2026-12-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/istoriju-dovanos-literaturos-savaites-klubo-v-sezono-3-susitikimas-2026-12-17",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
     }
   ],
   "air_quality": {
