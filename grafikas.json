@@ -37,7 +37,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -99,13 +99,6 @@
   ],
   "kaunas_events": [
     {
-      "title": "Ekskursija su kuratore XIII Lietuvos medalių trienalės parodoje",
-      "date": "2026-11-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-su-kuratore-xiii-lietuvos-medaliu-trienales-parodoje-2026-11-29",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
       "title": "„Skambantys raštai“ | audiovizualinė instaliacija",
       "date": "2026-11-30",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/skambantys-rastai-audiovizualine-instaliacija-2026-11-30",
@@ -116,6 +109,13 @@
       "title": "Skrydis į Kalėdas",
       "date": "2026-12-01",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/skrydis-i-kaledas-2026-12-01",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
+      "title": "Kalėdų senelio rezidencija Obelynėje – šventinė erdvė jaukioms akimirkoms ir šeimos fotosesijoms",
+      "date": "2026-12-01",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledu-senelio-rezidencija-obelyneje-sventine-erdve-jaukioms-akimirkoms-ir-seimos-fotosesijoms-2026-12-01",
       "source": "Kaunas Pilnas",
       "category": "Šventės"
     },
@@ -188,6 +188,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-j-zikaro-namuose-muziejuje-2026-12-03",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "Kaune atidaroma tapytojo Raimundo Dzimidavičiaus personalinė paroda „Atėję žvaigždžių takais“",
+      "date": "2026-12-03",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaune-atidaroma-tapytojo-raimundo-dzimidaviciaus-personaline-paroda-ateje-zvaigzdziu-takais-2026-12-03",
+      "source": "Kaunas Pilnas",
+      "category": "Parodos"
     },
     {
       "title": "Kalėdos su KMM",
@@ -424,6 +431,13 @@
       "title": "LITERAČIŲ VAKARAS",
       "date": "2026-12-05",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/literaciu-vakaras-2026-12-05",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "VD11: aludės gimtadienis ir salono įkurtuvės",
+      "date": "2026-12-05",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vd11-aludes-gimtadienis-ir-salono-ikurtuves-2026-12-05",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
     },
@@ -783,24 +797,10 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2026-12-16",
       "source": "Kaunas Pilnas",
       "category": "Edukaciniai"
-    },
-    {
-      "title": "Beatos Nicholson knygos „Valgyk ir žydėk“ pristatymas",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/beatos-nicholson-knygos-valgyk-ir-zydek-pristatymas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Istorijų dovanos. „Literatūros savaitės“ klubo V sezono 3 susitikimas",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/istoriju-dovanos-literaturos-savaites-klubo-v-sezono-3-susitikimas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
     }
   ],
   "air_quality": {
-    "index": 22,
+    "index": 23,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
