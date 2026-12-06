@@ -36,7 +36,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -58,111 +58,12 @@
       "date": "Naujausia"
     }
   ],
-  "events": [
-    {
-      "title": "Augalų biotechnologijos: nuo ląstelės iki žydinčio augalo",
-      "url": "https://botanika.vdu.lt/ivykiai/augalu-biotechnologijos-nuo-lasteles-iki-zydincio-augalo-2",
-      "date": "2026-12-17",
-      "source": "Botanikos sodas"
-    },
-    {
-      "title": "Muzikos ir skonių vakaras oranžerijoje",
-      "url": "https://botanika.vdu.lt/ivykiai/muzikos-ir-skoniu-vakaras-oranzerijoje",
-      "date": "2026-12-12",
-      "source": "Botanikos sodas"
-    },
-    {
-      "title": "Muzikos ir skonių vakarai oranžerijoje",
-      "url": "https://botanika.vdu.lt/ivykiai/oranzerijos-skambesiai-koncertas-kaune",
-      "date": "2026-12-05",
-      "source": "Botanikos sodas"
-    },
-    {
-      "title": "Edukacija „Kalėdinių vainikų pynimas“",
-      "url": "https://kaunobiblioteka.lt/edukacija-kalediniu-vainiku-pynimas",
-      "date": "2026-12-10",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-12",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Knygų klubas jaunimui",
-      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    }
-  ],
+  "events": [],
   "kaunas_events": [
     {
-      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Šiltos Kalėdos Raudondvario pilyje: minkštų filco žaisliukų dirbtuvės visai šeimai",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/siltos-kaledos-raudondvario-pilyje-minkstu-filco-zaisliuku-dirbtuves-visai-seimai-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Živilės Bardzilauskaitės-Bergins tapybos darbų parodos „Tęsinys...“ atidarymas",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ziviles-bardzilauskaites-bergins-tapybos-darbu-parodos-tesinys-atidarymas-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "LITERAČIŲ VAKARAS",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/literaciu-vakaras-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Moters balsas: Nuo Reino iki Galilėjos ežero",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/moters-balsas-nuo-reino-iki-galilejos-ezero-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "VD11: aludės gimtadienis ir salono įkurtuvės",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vd11-aludes-gimtadienis-ir-salono-ikurtuves-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Tempus Laudis. Sakralinės muzikos koncertas",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tempus-laudis-sakralines-muzikos-koncertas-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Improvizacinės komedijos ŠOU!",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/improvizacines-komedijos-sou-2026-12-05",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Spektaklis NOKTIURNAS | rež. G. Padegimas",
-      "date": "2026-12-05",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-noktiurnas-rez-g-padegimas-2026-12-05",
+      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
+      "date": "2026-12-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2026-12-06",
       "source": "Kaunas Pilnas",
       "category": "Scena"
     },
@@ -170,13 +71,6 @@
       "title": "GAJA MARA | spektaklis besilaukiančioms ir vaikams iki 3 m.",
       "date": "2026-12-06",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/gaja-mara-spektaklis-besilaukiancioms-ir-vaikams-iki-3-m-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2026-12-06",
       "source": "Kaunas Pilnas",
       "category": "Scena"
     },
@@ -284,6 +178,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/menotyriaujam-paskaita-iseivijos-menininkai-ir-sovietu-lietuva-rysiai-dovanos-ir-nuobaudos-2026-12-09",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "Paroda „AUTORINIŲ ŠVENTINIŲ SVEIKINIMŲ TRADICIJA. Ką pasakoja PF?“",
+      "date": "2026-12-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paroda-autoriniu-sventiniu-sveikinimu-tradicija-ka-pasakoja-pf-2026-12-09",
+      "source": "Kaunas Pilnas",
+      "category": "Parodos"
     },
     {
       "title": "Akvarelisto Sergiy Lysyy autorinių darbų parodos „Akimirka“ atidarymas",
@@ -536,6 +437,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-13",
       "source": "Kaunas Pilnas",
       "category": "Šventės"
+    },
+    {
+      "title": "Koncertas MAGNUM MYSTERIUM | Choras VERITAS",
+      "date": "2026-12-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-magnum-mysterium-choras-veritas-2026-12-13",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
     },
     {
       "title": "TYRI ATSPINDŽIAI",
@@ -802,10 +710,59 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2026-12-19",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "MEILĖ. AISTRA. ILGESYS.",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/meile-aistra-ilgesys-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "VYTAUTAS V. IR RAMUNĖ LANDSBERGIAI",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vytautas-v-ir-ramune-landsbergiai-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Kalėdinio vainiko dirbtuvės",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
+      "title": "Muzikinė popietė visai šeimai KALĖDINĖ PASAKA „SNIEGO SENIS“",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikine-popiete-visai-seimai-kaledine-pasaka-sniego-senis-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "DOMINO teatro spektaklis „Kakė Makė ir didžiausias lobis“",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-spektaklis-kake-make-ir-didziausias-lobis-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Kalėdinio vainiko dirbtuvės",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
     }
   ],
   "air_quality": {
-    "index": 23,
+    "index": 28,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
