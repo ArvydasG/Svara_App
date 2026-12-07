@@ -36,7 +36,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -58,64 +58,51 @@
       "date": "Naujausia"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Augalų biotechnologijos: nuo ląstelės iki žydinčio augalo",
+      "url": "https://botanika.vdu.lt/ivykiai/augalu-biotechnologijos-nuo-lasteles-iki-zydincio-augalo-2",
+      "date": "2026-12-17",
+      "source": "Botanikos sodas"
+    },
+    {
+      "title": "Muzikos ir skonių vakaras oranžerijoje",
+      "url": "https://botanika.vdu.lt/ivykiai/muzikos-ir-skoniu-vakaras-oranzerijoje",
+      "date": "2026-12-12",
+      "source": "Botanikos sodas"
+    },
+    {
+      "title": "Informacija apie bibliotekos darbo laiką",
+      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-163",
+      "date": "2026-12-11",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Edukacija „Kalėdinių vainikų pynimas“",
+      "url": "https://kaunobiblioteka.lt/edukacija-kalediniu-vainiku-pynimas",
+      "date": "2026-12-10",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Simonos Griniūtės paroda „triukshhmas“",
+      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
+      "date": "2026-12-31",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-12",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Knygų klubas jaunimui",
+      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    }
+  ],
   "kaunas_events": [
-    {
-      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "GAJA MARA | spektaklis besilaukiančioms ir vaikams iki 3 m.",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/gaja-mara-spektaklis-besilaukiancioms-ir-vaikams-iki-3-m-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Kauno miesto globėjo Šv. Mikalojaus sugrįžimas į Rotušę",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kauno-miesto-globejo-sv-mikalojaus-sugrizimas-i-rotuse-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Armėniška gata: saldus laimės pyragas.",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/armeniska-gata-saldus-laimes-pyragas-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "KALĖDŲ STEBUKLO BELAUKIANT!",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledu-stebuklo-belaukiant-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "DONATAS PETREIKIS: WHERE I BELONG",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/donatas-petreikis-where-i-belong-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Videokaukas Romuvoje: „Įspėjantis pranešimas“ (2002)",
-      "date": "2026-12-06",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/videokaukas-romuvoje-ispejantis-pranesimas-2002-2026-12-06",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Seminaras „Gera klausa – geresnė gyvenimo kokybė“",
-      "date": "2026-12-07",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/seminaras-gera-klausa-geresne-gyvenimo-kokybe-2026-12-07",
-      "source": "Kaunas Pilnas",
-      "category": "Edukaciniai"
-    },
     {
       "title": "Loretos Jastramskienės knygos „Paukščiai ant ledo“ pristatymas",
       "date": "2026-12-07",
@@ -136,6 +123,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/symphony-of-magic-muzika-ikvepta-hario-poterio-filmu-pasaulio-2026-12-07",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
+    },
+    {
+      "title": "NEPAŽINTI SKONIAI 🥘 | 154 kultūros Kaunui",
+      "date": "2026-12-08",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nepazinti-skoniai-154-kulturos-kaunui-2026-12-08",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Voškonių Kalėdų eglutės įžiebimas",
@@ -502,6 +496,13 @@
       "category": "Muzika"
     },
     {
+      "title": "Mažylių trečiadienis | kalėdinių žaisliukų dirbtuvėlės",
+      "date": "2026-12-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/mazyliu-treciadienis-kalediniu-zaisliuku-dirbtuveles-2026-12-16",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
       "title": "Filmų „Lietuvos sąžinė - Petras Leonas“ ir „Liuda Vienožinskaitė-Purėnienė“ seansai archyve",
       "date": "2026-12-16",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/filmu-lietuvos-sazine-petras-leonas-ir-liuda-vienozinskaite-pureniene-seansai-archyve-2026-12-16",
@@ -759,12 +760,54 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-20",
       "source": "Kaunas Pilnas",
       "category": "Šventės"
+    },
+    {
+      "title": "Baletas „Snieguolė ir septyni nykštukai“",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/baletas-snieguole-ir-septyni-nykstukai-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "INGA JANKAUSKAITĖ IR KLAIPĖDOS BRASS",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/inga-jankauskaite-ir-klaipedos-brass-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "KAFKA INSOMNIA | rež. Ž. Vingelis",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kafka-insomnia-rez-z-vingelis-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Austieja",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/austieja-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Domino teatro komedija „Aukštakulniais per santuoką\"",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "ROKO BALADĖS",
+      "date": "2026-12-21",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/roko-balades-2026-12-21",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     }
   ],
   "air_quality": {
-    "index": 28,
-    "status": "Gera",
-    "description": "Oro kokybė gera, tinkama lauko veikloms.",
+    "index": 15,
+    "status": "Puiki",
+    "description": "Oras švarus, galite drąsiai vėdinti namus.",
     "station": "Noreikiškės"
   }
 }
