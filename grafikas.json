@@ -36,7 +36,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -103,27 +103,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "Loretos Jastramskienės knygos „Paukščiai ant ledo“ pristatymas",
-      "date": "2026-12-07",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/loretos-jastramskienes-knygos-pauksciai-ant-ledo-pristatymas-2026-12-07",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Lietuviškų šokių vakaras",
-      "date": "2026-12-07",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/lietuvisku-sokiu-vakaras-2026-12-07",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "SYMPHONY OF MAGIC. Muzika, įkvėpta Hario Poterio filmų pasaulio",
-      "date": "2026-12-07",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/symphony-of-magic-muzika-ikvepta-hario-poterio-filmu-pasaulio-2026-12-07",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
     {
       "title": "NEPAŽINTI SKONIAI 🥘 | 154 kultūros Kaunui",
       "date": "2026-12-08",
@@ -228,6 +207,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/zemynos-ir-donio-koncertas-tradicija-suskambusi-naujai-2026-12-10",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
+    },
+    {
+      "title": "DUTHOIT | UŽAMECKIS | MOCKŪNAS",
+      "date": "2026-12-10",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/duthoit-uzameckis-mockunas-2026-12-10",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Advento vakaras",
@@ -384,6 +370,13 @@
       "category": "Kiti"
     },
     {
+      "title": "Kviečiame į Andriaus Makarevičiaus parodos „PORTALAS“ atidarymą",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvieciame-i-andriaus-makareviciaus-parodos-portalas-atidaryma-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Rokas Kašėta – Dzūkiškas trio",
       "date": "2026-12-12",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/rokas-kaseta-dzukiskas-trio-2026-12-12",
@@ -461,11 +454,25 @@
       "category": "Parodos"
     },
     {
+      "title": "TAU paskaita „Valdo Adamkaus pasiekimai aplinkosaugoje: faktai, istorijos, archyvai“",
+      "date": "2026-12-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tau-paskaita-valdo-adamkaus-pasiekimai-aplinkosaugoje-faktai-istorijos-archyvai-2026-12-15",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Žaliakalnio Kalėdos 2026 🎄",
       "date": "2026-12-15",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/zaliakalnio-kaledos-2026-2026-12-15",
       "source": "Kaunas Pilnas",
       "category": "Šventės"
+    },
+    {
+      "title": "Miestas kaip vertybė: kaip gyventi modernizmą?",
+      "date": "2026-12-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/miestas-kaip-vertybe-kaip-gyventi-modernizma-2026-12-15",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "DOMINO teatro komedija „Urvinis žmogus“ vaidina Paulius Valaskevičius",
@@ -795,17 +802,10 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2026-12-20",
       "source": "Kaunas Pilnas",
       "category": "Scena"
-    },
-    {
-      "title": "ROKO BALADĖS",
-      "date": "2026-12-21",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/roko-balades-2026-12-21",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
     }
   ],
   "air_quality": {
-    "index": 15,
+    "index": 20,
     "status": "Puiki",
     "description": "Oras švarus, galite drąsiai vėdinti namus.",
     "station": "Noreikiškės"
