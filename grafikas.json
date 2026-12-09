@@ -36,7 +36,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -104,69 +104,6 @@
   ],
   "kaunas_events": [
     {
-      "title": "NEPAŽINTI SKONIAI 🥘 | 154 kultūros Kaunui",
-      "date": "2026-12-08",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nepazinti-skoniai-154-kulturos-kaunui-2026-12-08",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Voškonių Kalėdų eglutės įžiebimas",
-      "date": "2026-12-08",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/voskoniu-kaledu-eglutes-iziebimas-2026-12-08",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Koncertas „Garsų akvarelė“",
-      "date": "2026-12-08",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-garsu-akvarele-2026-12-08",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Domino teatro komedija „KLINIKA\"",
-      "date": "2026-12-08",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2026-12-08",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "„Amatauk su šeima“ drauge su etnografe Jūrate Bytaute. Šiaudinio žaisliuko edukacinės dirbtuvės „Kalėdų žvaigždė“",
-      "date": "2026-12-08",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/amatauk-su-seima-drauge-su-etnografe-jurate-bytaute-siaudinio-zaisliuko-edukacines-dirbtuves-kaledu-zvaigzde-2026-12-08",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Šokio spektaklis \"Ir taip toliau\"",
-      "date": "2026-12-08",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sokio-spektaklis-ir-taip-toliau-2026-12-08",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "#Menotyriaujam: paskaita „Išeivijos menininkai ir sovietų Lietuva: ryšiai, dovanos ir nuobaudos“",
-      "date": "2026-12-09",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/menotyriaujam-paskaita-iseivijos-menininkai-ir-sovietu-lietuva-rysiai-dovanos-ir-nuobaudos-2026-12-09",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Paroda „AUTORINIŲ ŠVENTINIŲ SVEIKINIMŲ TRADICIJA. Ką pasakoja PF?“",
-      "date": "2026-12-09",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paroda-autoriniu-sventiniu-sveikinimu-tradicija-ka-pasakoja-pf-2026-12-09",
-      "source": "Kaunas Pilnas",
-      "category": "Parodos"
-    },
-    {
-      "title": "Akvarelisto Sergiy Lysyy autorinių darbų parodos „Akimirka“ atidarymas",
-      "date": "2026-12-09",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/akvarelisto-sergiy-lysyy-autoriniu-darbu-parodos-akimirka-atidarymas-2026-12-09",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
       "title": "Literatūros vakaras „(Ne)paslėpta žaizda“",
       "date": "2026-12-09",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/literaturos-vakaras-ne-paslepta-zaizda-2026-12-09",
@@ -202,6 +139,13 @@
       "category": "Scena"
     },
     {
+      "title": "HOGAS OPEN JAM SESSION | S05E07",
+      "date": "2026-12-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/hogas-open-jam-session-s05e07-2026-12-09",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Žemynos ir Donio koncertas „Tradicija, suskambusi naujai“",
       "date": "2026-12-10",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/zemynos-ir-donio-koncertas-tradicija-suskambusi-naujai-2026-12-10",
@@ -233,6 +177,13 @@
       "title": "Performansų programa „Iš savęs“",
       "date": "2026-12-10",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/performansu-programa-is-saves-2026-12-10",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Prof. Liudo Mažylio paskaita",
+      "date": "2026-12-10",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/prof-liudo-mazylio-paskaita-2026-12-10",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
     },
@@ -277,6 +228,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/the-ditties-jubiliejus-15-2026-12-10",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "Paroda „Už linijos“",
+      "date": "2026-12-11",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paroda-uz-linijos-2026-12-11",
+      "source": "Kaunas Pilnas",
+      "category": "Parodos"
     },
     {
       "title": "Ekskursija J. Zikaro namuose-muziejuje",
@@ -354,6 +312,20 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2026-12-12",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "Literatūrinės arbatėlės: Balys Sruoga ir švenčių ratas",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/literaturines-arbateles-balys-sruoga-ir-svenciu-ratas-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
+    },
+    {
+      "title": "Tumas rašo laišką | Juozo Tumo-Vaižganto laiškų skaitymai",
+      "date": "2026-12-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tumas-raso-laiska-juozo-tumo-vaizganto-laisku-skaitymai-2026-12-12",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
     },
     {
       "title": "SEPTINTASIS RESPUBLIKINIS SUTARTINIŲ FESTIVALIS „SESĖ SODŲ SODINA“",
@@ -475,6 +447,13 @@
       "category": "Kiti"
     },
     {
+      "title": "IŠGIRSTI TĖKMĘ. Kanklių metams skirtos parodos pristatymas",
+      "date": "2026-12-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/isgirsti-tekme-kankliu-metams-skirtos-parodos-pristatymas-2026-12-15",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
+    },
+    {
       "title": "DOMINO teatro komedija „Urvinis žmogus“ vaidina Paulius Valaskevičius",
       "date": "2026-12-15",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-urvinis-zmogus-vaidina-paulius-valaskevicius-2026-12-15",
@@ -545,6 +524,13 @@
       "category": "Edukaciniai"
     },
     {
+      "title": "Marijos Aušrinės Pavilionienės knygos „Išsilaisvinimas iš grandinių“ pristatymas",
+      "date": "2026-12-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/marijos-ausrines-pavilionienes-knygos-issilaisvinimas-is-grandiniu-pristatymas-2026-12-17",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
+    },
+    {
       "title": "Susitikimas KAIMYNŲ SALONAS, Galaunių namuose-muziejuje",
       "date": "2026-12-17",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/susitikimas-kaimynu-salonas-galauniu-namuose-muziejuje-2026-12-17",
@@ -599,6 +585,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/romuvos-kinoteka-nuostabus-gyvenimas-1946-2026-12-17",
       "source": "Kaunas Pilnas",
       "category": "Kinas"
+    },
+    {
+      "title": "NUO MAČIŪNO IKI NAUJOKAIČIO: EKSKURSIJA SU FLUXUS RINKINIO KURATORE",
+      "date": "2026-12-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nuo-maciuno-iki-naujokaicio-ekskursija-su-fluxus-rinkinio-kuratore-2026-12-17",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
     },
     {
       "title": "MINDAUGO STUMBRO KVARTETAS",
@@ -720,6 +713,13 @@
       "category": "Ekskursijos"
     },
     {
+      "title": "PASKAITA „Frydricho Nyčės pėdsakaiBalio Sruogos gyvenime ir kūryboje“",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paskaita-frydricho-nyces-pedsakaibalio-sruogos-gyvenime-ir-kuryboje-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
       "date": "2026-12-19",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2026-12-19",
@@ -805,7 +805,7 @@
     }
   ],
   "air_quality": {
-    "index": 20,
+    "index": 19,
     "status": "Puiki",
     "description": "Oras švarus, galite drąsiai vėdinti namus.",
     "station": "Noreikiškės"
