@@ -36,7 +36,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -103,41 +103,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "Paroda „Už linijos“",
-      "date": "2026-12-11",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paroda-uz-linijos-2026-12-11",
-      "source": "Kaunas Pilnas",
-      "category": "Parodos"
-    },
-    {
-      "title": "Ekskursija J. Zikaro namuose-muziejuje",
-      "date": "2026-12-11",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-j-zikaro-namuose-muziejuje-2026-12-11",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Šokio teatro „ULNA“ fotografijų paroda „Kūnas, kuris kuria erdvę“",
-      "date": "2026-12-11",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sokio-teatro-ulna-fotografiju-paroda-kunas-kuris-kuria-erdve-2026-12-11",
-      "source": "Kaunas Pilnas",
-      "category": "Parodos"
-    },
-    {
-      "title": "KALĖDINĖ FANTAZIJA",
-      "date": "2026-12-11",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledine-fantazija-2026-12-11",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "PREMJERA! Banginis ant kranto | rež. Aistė Rekašiūtė",
-      "date": "2026-12-11",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/premjera-banginis-ant-kranto-rez-aiste-rekasiute-2026-12-11",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
     {
       "title": "Dirbtuvės apie savivertę",
       "date": "2026-12-12",
@@ -802,10 +767,45 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-j-zikaro-namuose-muziejuje-2026-12-30",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "Komedija I Pažadink savo vidinę deivę",
+      "date": "2026-12-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/komedija-i-pazadink-savo-vidine-deive-2026-12-30",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Vidas Bareikis – „Mono koncertas. Stereo spektaklis.“",
+      "date": "2026-12-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vidas-bareikis-mono-koncertas-stereo-spektaklis-2026-12-30",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "TOM JONES TRIBUTE. Delilah",
+      "date": "2026-12-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tom-jones-tribute-delilah-2026-12-30",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "LAIMINGŲ NAUJŲJŲ METŲ!",
+      "date": "2026-12-31",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/laimingu-naujuju-metu-2026-12-31",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "PAPILDOMAS NAUJAMETIS KONCERTAS Vienos valso ritmu",
+      "date": "2026-12-31",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/papildomas-naujametis-koncertas-vienos-valso-ritmu-2026-12-31",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
     }
   ],
   "air_quality": {
-    "index": 32,
+    "index": 25,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
