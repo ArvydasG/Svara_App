@@ -36,7 +36,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -58,101 +58,8 @@
       "date": "Naujausia"
     }
   ],
-  "events": [
-    {
-      "title": "Augalų biotechnologijos: nuo ląstelės iki žydinčio augalo",
-      "url": "https://botanika.vdu.lt/ivykiai/augalu-biotechnologijos-nuo-lasteles-iki-zydincio-augalo-2",
-      "date": "2026-12-17",
-      "source": "Botanikos sodas"
-    },
-    {
-      "title": "Muzikos ir skonių vakaras oranžerijoje",
-      "url": "https://botanika.vdu.lt/ivykiai/muzikos-ir-skoniu-vakaras-oranzerijoje",
-      "date": "2026-12-12",
-      "source": "Botanikos sodas"
-    },
-    {
-      "title": "Informacija apie bibliotekos darbo laiką",
-      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-163",
-      "date": "2026-12-11",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-12",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Knygų klubas jaunimui",
-      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    }
-  ],
+  "events": [],
   "kaunas_events": [
-    {
-      "title": "LELIUMAI: pas pranciškonus. Adventinė ekskursija",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/leliumai-pas-pranciskonus-adventine-ekskursija-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "DOMINO teatro miuziklas „Paryžiaus Katedra“",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-miuziklas-paryziaus-katedra-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Arturo Bumšteino performansas | Radijo kalnas",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/arturo-bumsteino-performansas-radijo-kalnas-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Ekskursiją su kuratore XIII Lietuvos medalių trienalės parodoje",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-su-kuratore-xiii-lietuvos-medaliu-trienales-parodoje-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Kalėdinio vainiko dirbtuvės",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Koncertas MAGNUM MYSTERIUM | Choras VERITAS",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-magnum-mysterium-choras-veritas-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "TYRI ATSPINDŽIAI",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tyri-atspindziai-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Grupės DRAUGAI koncertas",
-      "date": "2026-12-13",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-draugai-koncertas-2026-12-13",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
     {
       "title": "Knygų paroda iš Vytauto Skuodžio kolekcijos",
       "date": "2026-12-14",
@@ -796,12 +703,26 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-urvinis-zmogus-2027-01-10",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
+      "date": "2027-01-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2027-01-12",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Deimantų edukacija",
+      "date": "2027-01-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2027-01-12",
+      "source": "Kaunas Pilnas",
+      "category": "Edukaciniai"
     }
   ],
   "air_quality": {
-    "index": 22,
-    "status": "Gera",
-    "description": "Oro kokybė gera, tinkama lauko veikloms.",
+    "index": 20,
+    "status": "Puiki",
+    "description": "Oras švarus, galite drąsiai vėdinti namus.",
     "station": "Noreikiškės"
   }
 }
