@@ -4,7 +4,6 @@
       "description": "Mišrios atliekos",
       "containerType": "MK-128501 0,14",
       "dates": [
-        "2026-12-14",
         "2026-12-28",
         "2027-01-11",
         "2027-01-25",
@@ -36,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -85,69 +84,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "TAU paskaita „Valdo Adamkaus pasiekimai aplinkosaugoje: faktai, istorijos, archyvai“",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tau-paskaita-valdo-adamkaus-pasiekimai-aplinkosaugoje-faktai-istorijos-archyvai-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Žaliakalnio Kalėdos 2026 🎄",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/zaliakalnio-kaledos-2026-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Miestas kaip vertybė: kaip gyventi modernizmą?",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/miestas-kaip-vertybe-kaip-gyventi-modernizma-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "IŠGIRSTI TĖKMĘ. Kanklių metams skirtos parodos pristatymas",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/isgirsti-tekme-kankliu-metams-skirtos-parodos-pristatymas-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Kalėdinis susitikimas visai šeimai „Ar sugrįš Devyniaragis?“",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinis-susitikimas-visai-seimai-ar-sugris-devyniaragis-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "DOMINO teatro komedija „Urvinis žmogus“ vaidina Paulius Valaskevičius",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-urvinis-zmogus-vaidina-paulius-valaskevicius-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "VAKARAS TYLUS",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vakaras-tylus-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "TRENKSMO TAURĖ 2026",
-      "date": "2026-12-15",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/trenksmo-taure-2026-2026-12-15",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Atvira repeticija – pasidainavimai su folkloro ansambliu „Viešia“",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/atvira-repeticija-pasidainavimai-su-folkloro-ansambliu-viesia-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
     {
       "title": "MARMIAI - muzikinis spektaklis vaikams (N-3)",
       "date": "2026-12-16",
@@ -296,6 +232,13 @@
       "category": "Muzika"
     },
     {
+      "title": "Grupės „Geros blogybės“ paroda „Įtampos dalikliai“",
+      "date": "2026-12-18",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-geros-blogybes-paroda-itampos-dalikliai-2026-12-18",
+      "source": "Kaunas Pilnas",
+      "category": "Parodos"
+    },
+    {
       "title": "Jubiliejinė ekskursija „Prezidentas Kazys Grinius: praktinė demokratija“",
       "date": "2026-12-18",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/jubiliejine-ekskursija-prezidentas-kazys-grinius-praktine-demokratija-2026-12-18",
@@ -315,6 +258,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-aplink-pasauli-muzikine-dedikacija-smuiko-virtuozui-jaschai-heifetzui-2026-12-18",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
+    },
+    {
+      "title": "Naujametinio eglutės žaisliuko dirbtuvėlės",
+      "date": "2026-12-18",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/naujametinio-eglutes-zaisliuko-dirbtuveles-2026-12-18",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Šv. Mišios ir folkloro ansamblių koncertas UŽ GIRIŲ GIRIŲ",
@@ -401,6 +351,13 @@
       "category": "Kiti"
     },
     {
+      "title": "Susitikimas su grupės „Geros blogybės“ menininkais parodoje „Įtampos dalikliai“",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/susitikimas-su-grupes-geros-blogybes-menininkais-parodoje-itampos-dalikliai-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Bendruomenės"
+    },
+    {
       "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
       "date": "2026-12-19",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2026-12-19",
@@ -455,6 +412,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/baletas-snieguole-ir-septyni-nykstukai-2026-12-20",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "Kalėdinių giesmių koncertas",
+      "date": "2026-12-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kalediniu-giesmiu-koncertas-2026-12-20",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
     },
     {
       "title": "INGA JANKAUSKAITĖ IR KLAIPĖDOS BRASS",
@@ -756,12 +720,26 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/rytdienos-sviesos-viltys-2027-01-13",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "Interaktyvus spektaklis „Akys“",
+      "date": "2027-01-14",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/interaktyvus-spektaklis-akys-2027-01-14",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
+      "date": "2027-01-14",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2027-01-14",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 0,
-    "status": "Puiki",
-    "description": "Oras švarus, galite drąsiai vėdinti namus.",
+    "index": 35,
+    "status": "Gera",
+    "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
   }
 }
