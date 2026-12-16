@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -65,15 +65,15 @@
       "source": "Botanikos sodas"
     },
     {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
+      "date": "Aktualu",
       "source": "Biblioteka"
     },
     {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-12",
-      "date": "Aktualu",
+      "title": "Simonos Griniūtės paroda „triukshhmas“",
+      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
+      "date": "2026-12-31",
       "source": "Biblioteka"
     },
     {
@@ -84,27 +84,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "MARMIAI - muzikinis spektaklis vaikams (N-3)",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/marmiai-muzikinis-spektaklis-vaikams-n-3-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Mažylių trečiadienis | kalėdinių žaisliukų dirbtuvėlės",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/mazyliu-treciadienis-kalediniu-zaisliuku-dirbtuveles-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Filmų „Lietuvos sąžinė - Petras Leonas“ ir „Liuda Vienožinskaitė-Purėnienė“ seansai archyve",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/filmu-lietuvos-sazine-petras-leonas-ir-liuda-vienozinskaite-pureniene-seansai-archyve-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Kinas"
-    },
     {
       "title": "Ekskursija su parodos kuratore ir muzikinio kūrinio premjera",
       "date": "2026-12-16",
@@ -386,6 +365,13 @@
       "category": "Šventės"
     },
     {
+      "title": "Impro džemas su Kalėdine viktorina (komedijos vakaras)",
+      "date": "2026-12-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/impro-dzemas-su-kaledine-viktorina-komedijos-vakaras-2026-12-19",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
       "title": "Muzikinė popietė visai šeimai KALĖDINĖ PASAKA „SNIEGO SENIS“",
       "date": "2026-12-20",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikine-popiete-visai-seimai-kaledine-pasaka-sniego-senis-2026-12-20",
@@ -659,6 +645,13 @@
       "category": "Scena"
     },
     {
+      "title": "Kauno klubų mugė",
+      "date": "2027-01-07",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kauno-klubu-muge-2027-01-07",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
       "title": "Rūta Kučinskaitė „Sodas, apie kurį nutylima“.",
       "date": "2027-01-07",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ruta-kucinskaite-sodas-apie-kuri-nutylima-2027-01-07",
@@ -734,10 +727,31 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2027-01-14",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Interaktyvus spektaklis „Akys“",
+      "date": "2027-01-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/interaktyvus-spektaklis-akys-2027-01-15",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "FILMO „AUKSO BULVĖ“ PERŽIŪRA IR POKALBIS SU KŪRĖJA EDITA SŪDŽIŪTE",
+      "date": "2027-01-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/filmo-aukso-bulve-perziura-ir-pokalbis-su-kureja-edita-sudziute-2027-01-15",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
+    },
+    {
+      "title": "Domino teatro Premjera Vieno vakaro uošviai",
+      "date": "2027-01-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2027-01-15",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 35,
+    "index": 29,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
