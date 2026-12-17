@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -71,6 +71,12 @@
       "source": "Biblioteka"
     },
     {
+      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
+      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
+      "date": "2026-12-23",
+      "source": "Biblioteka"
+    },
+    {
       "title": "Simonos Griniūtės paroda „triukshhmas“",
       "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
       "date": "2026-12-31",
@@ -84,34 +90,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "Ekskursija su parodos kuratore ir muzikinio kūrinio premjera",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-su-parodos-kuratore-ir-muzikinio-kurinio-premjera-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Juokingos Kalėdos | Improvizacijos šou",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/juokingos-kaledos-improvizacijos-sou-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Koncertas  „WHITE & BLACK. Millennium Hits“",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-white-black-millennium-hits-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Deimantų edukacija",
-      "date": "2026-12-16",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2026-12-16",
-      "source": "Kaunas Pilnas",
-      "category": "Edukaciniai"
-    },
     {
       "title": "Marijos Aušrinės Pavilionienės knygos „Išsilaisvinimas iš grandinių“ pristatymas",
       "date": "2026-12-17",
@@ -694,6 +672,13 @@
       "category": "Scena"
     },
     {
+      "title": "„8plius1“ tapytojų grupės parodos „Slinktys“ atidarymas",
+      "date": "2027-01-11",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/8plius1-tapytoju-grupes-parodos-slinktys-atidarymas-2027-01-11",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
       "date": "2027-01-12",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2027-01-12",
@@ -748,10 +733,31 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2027-01-15",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Muzikinis spektaklis vaikams „Pelėda Drūlija 3 ir diena NE“",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikinis-spektaklis-vaikams-peleda-drulija-3-ir-diena-ne-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Karštos naujienos – paskutinis šokis laisvei? | aut. Kristina Kulinič",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/karstos-naujienos-paskutinis-sokis-laisvei-aut-kristina-kulinic-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 29,
+    "index": 38,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
