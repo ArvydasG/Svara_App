@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -57,150 +57,21 @@
       "date": "Naujausia"
     }
   ],
-  "events": [
-    {
-      "title": "Augalų biotechnologijos: nuo ląstelės iki žydinčio augalo",
-      "url": "https://botanika.vdu.lt/ivykiai/augalu-biotechnologijos-nuo-lasteles-iki-zydincio-augalo-2",
-      "date": "2026-12-17",
-      "source": "Botanikos sodas"
-    },
-    {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
-      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
-      "date": "2026-12-23",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Knygų klubas jaunimui",
-      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    }
-  ],
+  "events": [],
   "kaunas_events": [
-    {
-      "title": "Marijos Aušrinės Pavilionienės knygos „Išsilaisvinimas iš grandinių“ pristatymas",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/marijos-ausrines-pavilionienes-knygos-issilaisvinimas-is-grandiniu-pristatymas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Susitikimas KAIMYNŲ SALONAS, Galaunių namuose-muziejuje",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/susitikimas-kaimynu-salonas-galauniu-namuose-muziejuje-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Bendruomenės"
-    },
-    {
-      "title": "Parodos „Neramūs 1926-ieji: jaunos demokratijos išbandymas“ atidarymas (su kvietimais)",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/parodos-neramus-1926-ieji-jaunos-demokratijos-isbandymas-atidarymas-su-kvietimais-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Čiurlionio kūrybos saugotojai Valerijai Čiurlionytei-Karužienei – 130",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ciurlionio-kurybos-saugotojai-valerijai-ciurlionytei-karuzienei-130-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Rusnės Kulevičiūtės knygos „Kita stotelė – nepatogi“ pristatymas",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/rusnes-kuleviciutes-knygos-kita-stotele-nepatogi-pristatymas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Beatos Nicholson knygos „Valgyk ir žydėk“ pristatymas (registracija sustabdyta)",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/beatos-nicholson-knygos-valgyk-ir-zydek-pristatymas-registracija-sustabdyta-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "Istorijų dovanos. „Literatūros savaitės“ klubo V sezono 3 susitikimas",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/istoriju-dovanos-literaturos-savaites-klubo-v-sezono-3-susitikimas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Literatūra"
-    },
-    {
-      "title": "„Bangos“ – Domanto Pūro ir Igno Šoliūno elektroakustinė programa | Radijo kalnas",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/bangos-domanto-puro-ir-igno-soliuno-elektroakustine-programa-radijo-kalnas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Romuvos kinoteka: „Nuostabus gyvenimas“ (1946)",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/romuvos-kinoteka-nuostabus-gyvenimas-1946-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Kinas"
-    },
-    {
-      "title": "NUO MAČIŪNO IKI NAUJOKAIČIO: EKSKURSIJA SU FLUXUS RINKINIO KURATORE",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nuo-maciuno-iki-naujokaicio-ekskursija-su-fluxus-rinkinio-kuratore-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "MINDAUGO STUMBRO KVARTETAS",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/mindaugo-stumbro-kvartetas-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "KKC šventinis koncertas „BALTI ŽIEMOS SAPNAI“",
-      "date": "2026-12-17",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kkc-sventinis-koncertas-balti-ziemos-sapnai-2026-12-17",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "LELIUMAI: pas benediktines. Adventinė ekskursija",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/leliumai-pas-benediktines-adventine-ekskursija-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Justės Sakalytės koncertas „Gerai, kad pasnigo“",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/justes-sakalytes-koncertas-gerai-kad-pasnigo-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Grupės „Geros blogybės“ paroda „Įtampos dalikliai“",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-geros-blogybes-paroda-itampos-dalikliai-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Parodos"
-    },
     {
       "title": "Jubiliejinė ekskursija „Prezidentas Kazys Grinius: praktinė demokratija“",
       "date": "2026-12-18",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/jubiliejine-ekskursija-prezidentas-kazys-grinius-praktine-demokratija-2026-12-18",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "Kviečiame į kalėdines edukacijas Jūsų vaikučius",
+      "date": "2026-12-18",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvieciame-i-kaledines-edukacijas-jusu-vaikucius-2026-12-18",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
     },
     {
       "title": "Dainuojantis paplūdimys „Saulė ir jūra“",
@@ -427,6 +298,13 @@
       "category": "Scena"
     },
     {
+      "title": "Kalėdinis koncertas",
+      "date": "2026-12-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinis-koncertas-2026-12-23",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
       "title": "Domino teatro nuotykių komedija „Prie dangaus vartų“",
       "date": "2026-12-23",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-nuotykiu-komedija-prie-dangaus-vartu-2026-12-23",
@@ -535,6 +413,13 @@
       "title": "Vidas Bareikis – „Mono koncertas. Stereo spektaklis.“",
       "date": "2026-12-30",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vidas-bareikis-mono-koncertas-stereo-spektaklis-2026-12-30",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "Šventinis koncertas",
+      "date": "2026-12-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sventinis-koncertas-2026-12-30",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
     },
@@ -754,12 +639,19 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/karstos-naujienos-paskutinis-sokis-laisvei-aut-kristina-kulinic-2027-01-16",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Spektaklis vaikams I APIE DRAUGYSTĘ",
+      "date": "2027-01-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-vaikams-i-apie-draugyste-2027-01-17",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 38,
-    "status": "Gera",
-    "description": "Oro kokybė gera, tinkama lauko veikloms.",
+    "index": 46,
+    "status": "Vidutinė",
+    "description": "Oro kokybė vidutinė, jautriems asmenims rekomenduojama riboti buvimą lauke.",
     "station": "Noreikiškės"
   }
 }
