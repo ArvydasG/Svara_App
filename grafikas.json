@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -59,83 +59,6 @@
   ],
   "events": [],
   "kaunas_events": [
-    {
-      "title": "Jubiliejinė ekskursija „Prezidentas Kazys Grinius: praktinė demokratija“",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/jubiliejine-ekskursija-prezidentas-kazys-grinius-praktine-demokratija-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Kviečiame į kalėdines edukacijas Jūsų vaikučius",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvieciame-i-kaledines-edukacijas-jusu-vaikucius-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Dainuojantis paplūdimys „Saulė ir jūra“",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/dainuojantis-papludimys-saule-ir-jura-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Koncertas „Aplink pasaulį. Muzikinė dedikacija smuiko virtuozui Jaschai Heifetzui“",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-aplink-pasauli-muzikine-dedikacija-smuiko-virtuozui-jaschai-heifetzui-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Naujametinio eglutės žaisliuko dirbtuvėlės",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/naujametinio-eglutes-zaisliuko-dirbtuveles-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Šv. Mišios ir folkloro ansamblių koncertas UŽ GIRIŲ GIRIŲ",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sv-misios-ir-folkloro-ansambliu-koncertas-uz-giriu-giriu-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Spektaklis AKMENYS JO KIŠENĖSE | rež. G. Padegimas",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-akmenys-jo-kisenese-rez-g-padegimas-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "VIENOS VALSŲ DIDYBĖ",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vienos-valsu-didybe-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Kalėdos su bardais",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledos-su-bardais-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Domino teatro komedija „KLINIKA\"",
-      "date": "2026-12-18",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2026-12-18",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Tour of Pazaislis Camaldolese Monastery (Pazaislis in English)",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tour-of-pazaislis-camaldolese-monastery-pazaislis-in-english-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
     {
       "title": "Šiltos Kalėdos Raudondvario pilyje: minkštų filco žaisliukų dirbtuvės visai šeimai",
       "date": "2026-12-19",
@@ -298,6 +221,13 @@
       "category": "Scena"
     },
     {
+      "title": "Orientacinis žaidimas „Kauno burtininkas“",
+      "date": "2026-12-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2026-12-23",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Kalėdinis koncertas",
       "date": "2026-12-23",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinis-koncertas-2026-12-23",
@@ -392,6 +322,13 @@
       "title": "ŠVENTINĖ RAPSODIJA",
       "date": "2026-12-29",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sventine-rapsodija-2026-12-29",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Orientacinis žaidimas „Kauno burtininkas“",
+      "date": "2026-12-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2026-12-30",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
     },
@@ -499,6 +436,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-02",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "Ekskursija-žaidimas „Laikinoji sostinė“",
+      "date": "2027-01-03",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-zaidimas-laikinoji-sostine-2027-01-03",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
     },
     {
       "title": "Domino teatro komedija „KLINIKA\"",
@@ -649,9 +593,9 @@
     }
   ],
   "air_quality": {
-    "index": 46,
-    "status": "Vidutinė",
-    "description": "Oro kokybė vidutinė, jautriems asmenims rekomenduojama riboti buvimą lauke.",
+    "index": 40,
+    "status": "Gera",
+    "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
   }
 }
