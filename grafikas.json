@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -57,92 +57,33 @@
       "date": "Naujausia"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
+      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
+      "date": "2026-12-23",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Simonos Griniūtės paroda „triukshhmas“",
+      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
+      "date": "2026-12-31",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Knygų klubas jaunimui",
+      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    }
+  ],
   "kaunas_events": [
-    {
-      "title": "Šiltos Kalėdos Raudondvario pilyje: minkštų filco žaisliukų dirbtuvės visai šeimai",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/siltos-kaledos-raudondvario-pilyje-minkstu-filco-zaisliuku-dirbtuves-visai-seimai-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Ekskursijos KMM",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Ekskursija Galaunių namuose-muziejuje",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-galauniu-namuose-muziejuje-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "PASKAITA „Frydricho Nyčės pėdsakaiBalio Sruogos gyvenime ir kūryboje“",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paskaita-frydricho-nyces-pedsakaibalio-sruogos-gyvenime-ir-kuryboje-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Susitikimas su grupės „Geros blogybės“ menininkais parodoje „Įtampos dalikliai“",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/susitikimas-su-grupes-geros-blogybes-menininkais-parodoje-itampos-dalikliai-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Bendruomenės"
-    },
-    {
-      "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "MEILĖ. AISTRA. ILGESYS.",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/meile-aistra-ilgesys-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "VYTAUTAS V. IR RAMUNĖ LANDSBERGIAI",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vytautas-v-ir-ramune-landsbergiai-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Kalėdinio vainiko dirbtuvės",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Impro džemas su Kalėdine viktorina (komedijos vakaras)",
-      "date": "2026-12-19",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/impro-dzemas-su-kaledine-viktorina-komedijos-vakaras-2026-12-19",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
     {
       "title": "Muzikinė popietė visai šeimai KALĖDINĖ PASAKA „SNIEGO SENIS“",
       "date": "2026-12-20",
@@ -431,9 +372,23 @@
       "category": "Ekskursijos"
     },
     {
+      "title": "Ekskursijos KMM",
+      "date": "2027-01-02",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-02",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
       "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
       "date": "2027-01-02",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-02",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
+      "date": "2027-01-02",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2027-01-02",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
     },
@@ -478,6 +433,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-akmenys-jo-kisenese-rez-g-padegimas-2027-01-08",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Ekskursijos KMM",
+      "date": "2027-01-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-09",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
     },
     {
       "title": "Spektaklis NOKTIURNAS | rež. G. Padegimas",
@@ -571,9 +533,23 @@
       "category": "Muzika"
     },
     {
+      "title": "Ekskursijos KMM",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
       "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
       "date": "2027-01-16",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2027-01-16",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
     },
@@ -590,10 +566,17 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-vaikams-i-apie-draugyste-2027-01-17",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Spektaklis KAFKA INSOMNIA | rež. Ž. Vingelis",
+      "date": "2027-01-19",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-kafka-insomnia-rez-z-vingelis-2027-01-19",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 40,
+    "index": 30,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
