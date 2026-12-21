@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -84,69 +84,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "Muzikinė popietė visai šeimai KALĖDINĖ PASAKA „SNIEGO SENIS“",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikine-popiete-visai-seimai-kaledine-pasaka-sniego-senis-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "DOMINO teatro spektaklis „Kakė Makė ir didžiausias lobis“",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-spektaklis-kake-make-ir-didziausias-lobis-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Kalėdinio vainiko dirbtuvės",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinio-vainiko-dirbtuves-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "Baletas „Snieguolė ir septyni nykštukai“",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/baletas-snieguole-ir-septyni-nykstukai-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Kalėdinių giesmių koncertas",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kalediniu-giesmiu-koncertas-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "INGA JANKAUSKAITĖ IR KLAIPĖDOS BRASS",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/inga-jankauskaite-ir-klaipedos-brass-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "KAFKA INSOMNIA | rež. Ž. Vingelis",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kafka-insomnia-rez-z-vingelis-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Austieja",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/austieja-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Domino teatro komedija „Aukštakulniais per santuoką\"",
-      "date": "2026-12-20",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2026-12-20",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
     {
       "title": "ROKO BALADĖS",
       "date": "2026-12-21",
@@ -573,10 +510,31 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-kafka-insomnia-rez-z-vingelis-2027-01-19",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Spektaklis PAGALVINIS N-16 | rež. Gintaras Varnas",
+      "date": "2027-01-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-pagalvinis-n-16-rez-gintaras-varnas-2027-01-20",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Šiuolaikinio žmogaus sunkumai ir skubėjimai: Dariaus Lengvino knygos „Patys jūs perdegėt“ pristatymas",
+      "date": "2027-01-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/siuolaikinio-zmogaus-sunkumai-ir-skubejimai-dariaus-lengvino-knygos-patys-jus-perdeget-pristatymas-2027-01-20",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
+    },
+    {
+      "title": "Domino teatro komedija „KLINIKA\"",
+      "date": "2027-01-20",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2027-01-20",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 30,
+    "index": 31,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
