@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -85,13 +85,6 @@
   ],
   "kaunas_events": [
     {
-      "title": "ROKO BALADĖS",
-      "date": "2026-12-21",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/roko-balades-2026-12-21",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
       "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
       "date": "2026-12-22",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2026-12-22",
@@ -134,6 +127,13 @@
       "category": "Kiti"
     },
     {
+      "title": "Ne vienas ir ne namuose",
+      "date": "2026-12-26",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ne-vienas-ir-ne-namuose-2026-12-26",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "MUZIKINĖ POPIETĖ VISAI ŠEIMAI „DISNĖJAUS FILMŲ MUZIKA“",
       "date": "2026-12-27",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikine-popiete-visai-seimai-disnejaus-filmu-muzika-2026-12-27",
@@ -167,6 +167,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/komedija-i-pazadink-savo-vidine-deive-2026-12-27",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "Nemokamas Kalėdinis koncertas Kauno Šv. arkangelo Mykolo (Įgulos) bažnyčioje",
+      "date": "2026-12-27",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nemokamas-kaledinis-koncertas-kauno-sv-arkangelo-mykolo-igulos-baznycioje-2026-12-27",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
     },
     {
       "title": "Domino teatro Premjera Vieno vakaro uošviai",
@@ -337,6 +344,13 @@
       "category": "Kinas"
     },
     {
+      "title": "Grupinė dailininkų paroda „Pradžia“",
+      "date": "2027-01-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupine-dailininku-paroda-pradzia-2027-01-06",
+      "source": "Kaunas Pilnas",
+      "category": "Parodos"
+    },
+    {
       "title": "Domino teatro komedija „KLINIKA\"",
       "date": "2027-01-06",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2027-01-06",
@@ -505,6 +519,13 @@
       "category": "Scena"
     },
     {
+      "title": "Japoniškas vakras: „Juodoji arbata“",
+      "date": "2027-01-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/japoniskas-vakras-juodoji-arbata-2027-01-17",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Spektaklis KAFKA INSOMNIA | rež. Ž. Vingelis",
       "date": "2027-01-19",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-kafka-insomnia-rez-z-vingelis-2027-01-19",
@@ -529,6 +550,27 @@
       "title": "Domino teatro komedija „KLINIKA\"",
       "date": "2027-01-20",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2027-01-20",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "NEPALAIDOTI MIRUSIEJI (rež. J. Vinciūnas)",
+      "date": "2027-01-21",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nepalaidoti-mirusieji-rez-j-vinciunas-2027-01-21",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "TARP ILGESIO IR AISTROS",
+      "date": "2027-01-21",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tarp-ilgesio-ir-aistros-2027-01-21",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Domino teatro komedija „Aukštakulniais per santuoką\"",
+      "date": "2027-01-21",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2027-01-21",
       "source": "Kaunas Pilnas",
       "category": "Scena"
     }
