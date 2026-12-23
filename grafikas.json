@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -85,20 +85,6 @@
   ],
   "kaunas_events": [
     {
-      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
-      "date": "2026-12-22",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2026-12-22",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Orientacinis žaidimas „Kauno burtininkas“",
-      "date": "2026-12-23",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2026-12-23",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
       "title": "Kalėdinis koncertas",
       "date": "2026-12-23",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinis-koncertas-2026-12-23",
@@ -113,11 +99,25 @@
       "category": "Scena"
     },
     {
+      "title": "Domino teatro komedija „Aukštakulniais per santuoką\"",
+      "date": "2026-12-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2026-12-23",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
       "title": "Kariljono muzikos koncertai | Gruodis",
       "date": "2026-12-25",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kariljono-muzikos-koncertai-gruodis-2026-12-25",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
+    },
+    {
+      "title": "Domino teatro Premjera „Vieno vakaro uošviai“",
+      "date": "2026-12-25",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2026-12-25",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     },
     {
       "title": "OH, HAPPY DAY!",
@@ -344,11 +344,25 @@
       "category": "Kinas"
     },
     {
+      "title": "Lietuviškų šokių vakaras",
+      "date": "2027-01-04",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/lietuvisku-sokiu-vakaras-2027-01-04",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
       "title": "Grupinė dailininkų paroda „Pradžia“",
       "date": "2027-01-06",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupine-dailininku-paroda-pradzia-2027-01-06",
       "source": "Kaunas Pilnas",
       "category": "Parodos"
+    },
+    {
+      "title": "Ekskursija J. Zikaro namuose-muziejuje",
+      "date": "2027-01-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-j-zikaro-namuose-muziejuje-2027-01-06",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
     },
     {
       "title": "Domino teatro komedija „KLINIKA\"",
@@ -379,6 +393,13 @@
       "category": "Scena"
     },
     {
+      "title": "Pietų pertraukai – kelionė po Niujorką",
+      "date": "2027-01-08",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/pietu-pertraukai-kelione-po-niujorka-2027-01-08",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
       "title": "Spektaklis AKMENYS JO KIŠENĖSE | rež. G. Padegimas",
       "date": "2027-01-08",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-akmenys-jo-kisenese-rez-g-padegimas-2027-01-08",
@@ -386,11 +407,25 @@
       "category": "Scena"
     },
     {
+      "title": "Kūrybinės grafikos koliažo dirbtuvės",
+      "date": "2027-01-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kurybines-grafikos-koliazo-dirbtuves-2027-01-09",
+      "source": "Kaunas Pilnas",
+      "category": "Edukaciniai"
+    },
+    {
       "title": "Ekskursijos KMM",
       "date": "2027-01-09",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-09",
       "source": "Kaunas Pilnas",
       "category": "Ekskursijos"
+    },
+    {
+      "title": "Žmogus, kuris nukrito į žemę",
+      "date": "2027-01-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/zmogus-kuris-nukrito-i-zeme-2027-01-09",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Spektaklis NOKTIURNAS | rež. G. Padegimas",
@@ -491,6 +526,13 @@
       "category": "Ekskursijos"
     },
     {
+      "title": "Ekskursija parodoje ROMANAS",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-parodoje-romanas-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
       "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
       "date": "2027-01-16",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-16",
@@ -510,6 +552,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/karstos-naujienos-paskutinis-sokis-laisvei-aut-kristina-kulinic-2027-01-16",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Romuvos kinoteka: „Pano labirintas“",
+      "date": "2027-01-16",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/romuvos-kinoteka-pano-labirintas-2027-01-16",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
     },
     {
       "title": "Spektaklis vaikams I APIE DRAUGYSTĘ",
@@ -573,10 +622,17 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2027-01-21",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "DOMINO teatro komedija „Striptizo ereliai“",
+      "date": "2027-01-22",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-striptizo-ereliai-2027-01-22",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 31,
+    "index": 26,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
