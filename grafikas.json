@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -57,54 +57,8 @@
       "date": "Naujausia"
     }
   ],
-  "events": [
-    {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
-      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
-      "date": "2026-12-23",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Knygų klubas jaunimui",
-      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    }
-  ],
+  "events": [],
   "kaunas_events": [
-    {
-      "title": "Kalėdinis koncertas",
-      "date": "2026-12-23",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinis-koncertas-2026-12-23",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Domino teatro nuotykių komedija „Prie dangaus vartų“",
-      "date": "2026-12-23",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-nuotykiu-komedija-prie-dangaus-vartu-2026-12-23",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Domino teatro komedija „Aukštakulniais per santuoką\"",
-      "date": "2026-12-23",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-aukstakulniais-per-santuoka-2026-12-23",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
     {
       "title": "Kariljono muzikos koncertai | Gruodis",
       "date": "2026-12-25",
@@ -190,11 +144,25 @@
       "category": "Kiti"
     },
     {
+      "title": "Kviečiame į kalėdines edukacijas Jūsų vaikučius",
+      "date": "2026-12-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvieciame-i-kaledines-edukacijas-jusu-vaikucius-2026-12-29",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
       "title": "DOMINO teatro spektaklis \"Kakė Makė ir atversta knyga“",
       "date": "2026-12-29",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-spektaklis-kake-make-ir-atversta-knyga-2026-12-29",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Atminimo vakaras „Cirko artistei Vladislavai Variakojienei – 100“",
+      "date": "2026-12-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/atminimo-vakaras-cirko-artistei-vladislavai-variakojienei-100-2026-12-29",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Komedija I Pažadink savo vidinę deivę",
@@ -512,6 +480,13 @@
       "category": "Scena"
     },
     {
+      "title": "Nemokama Lindy Hop pagrindų pamoka",
+      "date": "2027-01-15",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nemokama-lindy-hop-pagrindu-pamoka-2027-01-15",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Muzikinis spektaklis vaikams „Pelėda Drūlija 3 ir diena NE“",
       "date": "2027-01-16",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikinis-spektaklis-vaikams-peleda-drulija-3-ir-diena-ne-2027-01-16",
@@ -629,10 +604,52 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-striptizo-ereliai-2027-01-22",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "URBAN ornitostogos: paukščių stebėjimo turas Nemuno saloje",
+      "date": "2027-01-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/urban-ornitostogos-pauksciu-stebejimo-turas-nemuno-saloje-2027-01-23",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Kalėdinės akvarelės dirbtuvės su menininku Sergiy Lysyy",
+      "date": "2027-01-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledines-akvareles-dirbtuves-su-menininku-sergiy-lysyy-2027-01-23",
+      "source": "Kaunas Pilnas",
+      "category": "Šventės"
+    },
+    {
+      "title": "Muzikinis spektaklis vaikams „Pelėda Drūlija 1“",
+      "date": "2027-01-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikinis-spektaklis-vaikams-peleda-drulija-1-2027-01-23",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "Ekskursijos KMM",
+      "date": "2027-01-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-23",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
+      "date": "2027-01-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2027-01-23",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "NUO M. K. ČIURLIONIO IKI ŠIŲ DIENŲ",
+      "date": "2027-01-23",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nuo-m-k-ciurlionio-iki-siu-dienu-2027-01-23",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     }
   ],
   "air_quality": {
-    "index": 26,
+    "index": 29,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
