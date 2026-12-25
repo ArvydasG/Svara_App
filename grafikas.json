@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -57,15 +57,33 @@
       "date": "Naujausia"
     }
   ],
-  "events": [],
-  "kaunas_events": [
+  "events": [
     {
-      "title": "Kariljono muzikos koncertai | Gruodis",
-      "date": "2026-12-25",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kariljono-muzikos-koncertai-gruodis-2026-12-25",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
+      "date": "Aktualu",
+      "source": "Biblioteka"
     },
+    {
+      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
+      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
+      "date": "2026-12-26",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Simonos Griniūtės paroda „triukshhmas“",
+      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
+      "date": "2026-12-31",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Knygų klubas jaunimui",
+      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    }
+  ],
+  "kaunas_events": [
     {
       "title": "Domino teatro Premjera „Vieno vakaro uošviai“",
       "date": "2026-12-25",
@@ -646,10 +664,24 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nuo-m-k-ciurlionio-iki-siu-dienu-2027-01-23",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "„Kakė Makė ir magiška kelionė“",
+      "date": "2027-01-24",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kake-make-ir-magiska-kelione-2027-01-24",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Domino teatro komedija „Vyrai pagal skelbimą\"",
+      "date": "2027-01-24",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-vyrai-pagal-skelbima-2027-01-24",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 29,
+    "index": 32,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
