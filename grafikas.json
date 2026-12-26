@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -57,40 +57,8 @@
       "date": "Naujausia"
     }
   ],
-  "events": [
-    {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
-      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
-      "date": "2026-12-26",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Knygų klubas jaunimui",
-      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    }
-  ],
+  "events": [],
   "kaunas_events": [
-    {
-      "title": "Domino teatro Premjera „Vieno vakaro uošviai“",
-      "date": "2026-12-25",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2026-12-25",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
     {
       "title": "OH, HAPPY DAY!",
       "date": "2026-12-26",
