@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -59,20 +59,6 @@
   ],
   "events": [],
   "kaunas_events": [
-    {
-      "title": "OH, HAPPY DAY!",
-      "date": "2026-12-26",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/oh-happy-day-2026-12-26",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Ne vienas ir ne namuose",
-      "date": "2026-12-26",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ne-vienas-ir-ne-namuose-2026-12-26",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
     {
       "title": "MUZIKINĖ POPIETĖ VISAI ŠEIMAI „DISNĖJAUS FILMŲ MUZIKA“",
       "date": "2026-12-27",
@@ -646,10 +632,24 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-vyrai-pagal-skelbima-2027-01-24",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "TRANScendentinis Barokas - Baroko muzikos vakaras smuikui ir vargonams",
+      "date": "2027-01-26",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/transcendentinis-barokas-baroko-muzikos-vakaras-smuikui-ir-vargonams-2027-01-26",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "Spektaklis LĖLIŲ NAMAI II (rež. A. Jankevičius)",
+      "date": "2027-01-26",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-leliu-namai-ii-rez-a-jankevicius-2027-01-26",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 32,
+    "index": 27,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
