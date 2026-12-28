@@ -35,7 +35,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -59,48 +59,6 @@
   ],
   "events": [],
   "kaunas_events": [
-    {
-      "title": "MUZIKINĖ POPIETĖ VISAI ŠEIMAI „DISNĖJAUS FILMŲ MUZIKA“",
-      "date": "2026-12-27",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/muzikine-popiete-visai-seimai-disnejaus-filmu-muzika-2026-12-27",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Kalėdinis koncertas",
-      "date": "2026-12-27",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledinis-koncertas-2026-12-27",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "KALĖDŲ DŽIAZAS",
-      "date": "2026-12-27",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kaledu-dziazas-2026-12-27",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Domino teatro komedija „KLINIKA\"",
-      "date": "2026-12-27",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2026-12-27",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Komedija I Pažadink savo vidinę deivę",
-      "date": "2026-12-27",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/komedija-i-pazadink-savo-vidine-deive-2026-12-27",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Nemokamas Kalėdinis koncertas Kauno Šv. arkangelo Mykolo (Įgulos) bažnyčioje",
-      "date": "2026-12-27",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nemokamas-kaledinis-koncertas-kauno-sv-arkangelo-mykolo-igulos-baznycioje-2026-12-27",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
     {
       "title": "Domino teatro Premjera Vieno vakaro uošviai",
       "date": "2026-12-28",
@@ -396,6 +354,13 @@
       "category": "Kiti"
     },
     {
+      "title": "Koncertas „Skambanti draugystė“",
+      "date": "2027-01-12",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/koncertas-skambanti-draugyste-2027-01-12",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
       "title": "KVĖPAVIMAS (N-16) | rež. A. Leonova",
       "date": "2027-01-12",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvepavimas-n-16-rez-a-leonova-2027-01-12",
@@ -422,6 +387,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/interaktyvus-spektaklis-akys-2027-01-14",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Turas su gidu parodoje „Patirti Jurgį Mačiūną“",
+      "date": "2027-01-14",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/turas-su-gidu-parodoje-patirti-jurgi-maciuna-2027-01-14",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
     },
     {
       "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
@@ -646,10 +618,24 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-leliu-namai-ii-rez-a-jankevicius-2027-01-26",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "GLOW | Premjera | šokio spektaklis",
+      "date": "2027-01-27",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/glow-premjera-sokio-spektaklis-2027-01-27",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Domino teatro Premjera „Vieno vakaro uošviai“",
+      "date": "2027-01-27",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2027-01-27",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 27,
+    "index": 24,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
