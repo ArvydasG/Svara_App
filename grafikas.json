@@ -4,7 +4,6 @@
       "description": "Mišrios atliekos",
       "containerType": "MK-128501 0,14",
       "dates": [
-        "2026-12-28",
         "2027-01-11",
         "2027-01-25",
         "2027-02-08",
@@ -35,7 +34,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -59,34 +58,6 @@
   ],
   "events": [],
   "kaunas_events": [
-    {
-      "title": "Domino teatro Premjera Vieno vakaro uošviai",
-      "date": "2026-12-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2026-12-28",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "SIMFONINĖ SALVĖ NAUJIESIEMS",
-      "date": "2026-12-28",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/simfonine-salve-naujiesiems-2026-12-28",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Kviečiame į kalėdines edukacijas Jūsų vaikučius",
-      "date": "2026-12-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kvieciame-i-kaledines-edukacijas-jusu-vaikucius-2026-12-29",
-      "source": "Kaunas Pilnas",
-      "category": "Šventės"
-    },
-    {
-      "title": "DOMINO teatro spektaklis \"Kakė Makė ir atversta knyga“",
-      "date": "2026-12-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-spektaklis-kake-make-ir-atversta-knyga-2026-12-29",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
     {
       "title": "Atminimo vakaras „Cirko artistei Vladislavai Variakojienei – 100“",
       "date": "2026-12-29",
@@ -256,6 +227,13 @@
       "category": "Parodos"
     },
     {
+      "title": "Paroda „Totemai. Kelias“",
+      "date": "2027-01-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paroda-totemai-kelias-2027-01-06",
+      "source": "Kaunas Pilnas",
+      "category": "Parodos"
+    },
+    {
       "title": "Ekskursija J. Zikaro namuose-muziejuje",
       "date": "2027-01-06",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-j-zikaro-namuose-muziejuje-2027-01-06",
@@ -268,6 +246,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-klinika-2027-01-06",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Argentinos TANGO pradedantiesiems | 01.06",
+      "date": "2027-01-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/argentinos-tango-pradedantiesiems-01-06-2027-01-06",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Kauno klubų mugė",
@@ -303,6 +288,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-akmenys-jo-kisenese-rez-g-padegimas-2027-01-08",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Argentinos TANGO pradedantiesiems | 01.09",
+      "date": "2027-01-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/argentinos-tango-pradedantiesiems-01-09-2027-01-09",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "Kūrybinės grafikos koliažo dirbtuvės",
@@ -487,6 +479,13 @@
       "category": "Scena"
     },
     {
+      "title": "Susitikimas su kūrėjais: „Barakuda“",
+      "date": "2027-01-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/susitikimas-su-kurejais-barakuda-2027-01-17",
+      "source": "Kaunas Pilnas",
+      "category": "Bendruomenės"
+    },
+    {
       "title": "Japoniškas vakras: „Juodoji arbata“",
       "date": "2027-01-17",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/japoniskas-vakras-juodoji-arbata-2027-01-17",
@@ -632,10 +631,24 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-vieno-vakaro-uosviai-2027-01-27",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "ELEGIJA TRIMS",
+      "date": "2027-01-28",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/elegija-trims-2027-01-28",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Deimantų edukacija",
+      "date": "2027-01-28",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2027-01-28",
+      "source": "Kaunas Pilnas",
+      "category": "Edukaciniai"
     }
   ],
   "air_quality": {
-    "index": 24,
+    "index": 21,
     "status": "Gera",
     "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
