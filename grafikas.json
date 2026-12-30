@@ -34,7 +34,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -56,43 +56,33 @@
       "date": "Naujausia"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
+      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
+      "date": "2026-12-31",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Simonos Griniūtės paroda „triukshhmas“",
+      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
+      "date": "2026-12-31",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Knygų klubas jaunimui",
+      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    }
+  ],
   "kaunas_events": [
-    {
-      "title": "Atminimo vakaras „Cirko artistei Vladislavai Variakojienei – 100“",
-      "date": "2026-12-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/atminimo-vakaras-cirko-artistei-vladislavai-variakojienei-100-2026-12-29",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Komedija I Pažadink savo vidinę deivę",
-      "date": "2026-12-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/komedija-i-pazadink-savo-vidine-deive-2026-12-29",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "ŠVENTINĖ RAPSODIJA",
-      "date": "2026-12-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sventine-rapsodija-2026-12-29",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Orientacinis žaidimas „Kauno burtininkas“",
-      "date": "2026-12-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2026-12-30",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Ekskursija J. Zikaro namuose-muziejuje",
-      "date": "2026-12-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-j-zikaro-namuose-muziejuje-2026-12-30",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
     {
       "title": "Komedija I Pažadink savo vidinę deivę",
       "date": "2026-12-30",
@@ -297,6 +287,13 @@
       "category": "Kiti"
     },
     {
+      "title": "SHISHI // KUR PLAUKIA DEIVĖ? | Emma Social Center",
+      "date": "2027-01-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/shishi-kur-plaukia-deive-emma-social-center-2027-01-09",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Kūrybinės grafikos koliažo dirbtuvės",
       "date": "2027-01-09",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kurybines-grafikos-koliazo-dirbtuves-2027-01-09",
@@ -372,6 +369,13 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/rytdienos-sviesos-viltys-2027-01-13",
       "source": "Kaunas Pilnas",
       "category": "Kiti"
+    },
+    {
+      "title": "Katalogo „Petro Rimšos mažoji plastika“ pristatymas",
+      "date": "2027-01-14",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/katalogo-petro-rimsos-mazoji-plastika-pristatymas-2027-01-14",
+      "source": "Kaunas Pilnas",
+      "category": "Literatūra"
     },
     {
       "title": "Interaktyvus spektaklis „Akys“",
@@ -645,12 +649,54 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2027-01-28",
       "source": "Kaunas Pilnas",
       "category": "Edukaciniai"
+    },
+    {
+      "title": "R. Leoncavallo opera „Pajacai“ | Kita Opera",
+      "date": "2027-01-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/r-leoncavallo-opera-pajacai-kita-opera-2027-01-29",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "NACIONALINĖS DARŽOVĖS (N-16) | rež. A. Dilytė",
+      "date": "2027-01-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/nacionalines-darzoves-n-16-rez-a-dilyte-2027-01-29",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "2027 M. PAVASARIO KONCERTŲ ABONEMENTAS",
+      "date": "2027-01-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/2027-m-pavasario-koncertu-abonementas-2027-01-29",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
+    },
+    {
+      "title": "SKAMBANTI EUROPA I",
+      "date": "2027-01-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/skambanti-europa-i-2027-01-29",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
+      "date": "2027-01-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2027-01-29",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Spektaklis „RANDOR KVIT ARBA KAS GUDRESNIS?“",
+      "date": "2027-01-29",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-randor-kvit-arba-kas-gudresnis-2027-01-29",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
     }
   ],
   "air_quality": {
-    "index": 21,
-    "status": "Gera",
-    "description": "Oro kokybė gera, tinkama lauko veikloms.",
+    "index": 15,
+    "status": "Puiki",
+    "description": "Oras švarus, galite drąsiai vėdinti namus.",
     "station": "Noreikiškės"
   }
 }
