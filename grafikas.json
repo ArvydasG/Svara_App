@@ -34,7 +34,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -58,15 +58,15 @@
   ],
   "events": [
     {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
       "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
       "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
       "date": "2026-12-31",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
+      "date": "Aktualu",
       "source": "Biblioteka"
     },
     {
@@ -83,34 +83,6 @@
     }
   ],
   "kaunas_events": [
-    {
-      "title": "Komedija I Pažadink savo vidinę deivę",
-      "date": "2026-12-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/komedija-i-pazadink-savo-vidine-deive-2026-12-30",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Vidas Bareikis – „Mono koncertas. Stereo spektaklis.“",
-      "date": "2026-12-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/vidas-bareikis-mono-koncertas-stereo-spektaklis-2026-12-30",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Šventinis koncertas",
-      "date": "2026-12-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sventinis-koncertas-2026-12-30",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "TOM JONES TRIBUTE. Delilah",
-      "date": "2026-12-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/tom-jones-tribute-delilah-2026-12-30",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
     {
       "title": "LAIMINGŲ NAUJŲJŲ METŲ!",
       "date": "2026-12-31",
@@ -217,6 +189,13 @@
       "category": "Parodos"
     },
     {
+      "title": "Orientacinis žaidimas „Kauno burtininkas“",
+      "date": "2027-01-06",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2027-01-06",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Paroda „Totemai. Kelias“",
       "date": "2027-01-06",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/paroda-totemai-kelias-2027-01-06",
@@ -315,11 +294,25 @@
       "category": "Kiti"
     },
     {
+      "title": "IMPRO džemas (komedijos vakaras)",
+      "date": "2027-01-09",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/impro-dzemas-komedijos-vakaras-2027-01-09",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "Spektaklis NOKTIURNAS | rež. G. Padegimas",
       "date": "2027-01-09",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-noktiurnas-rez-g-padegimas-2027-01-09",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Ekskursija-žaidimas „Laikinoji sostinė“",
+      "date": "2027-01-10",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-zaidimas-laikinoji-sostine-2027-01-10",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
     },
     {
       "title": "DOMINO teatro spektaklis „Kakė Makė ir didžiausias lobis“",
@@ -362,6 +355,34 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/deimantu-edukacija-2027-01-12",
       "source": "Kaunas Pilnas",
       "category": "Edukaciniai"
+    },
+    {
+      "title": "Laisvės gynėjų dienos minėjimas Domeikavoje",
+      "date": "2027-01-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/laisves-gyneju-dienos-minejimas-domeikavoje-2027-01-13",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Orientacinis žaidimas „Kauno burtininkas“",
+      "date": "2027-01-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2027-01-13",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "Laisvės gynėjų dienai paminėti - lietuviško kino filmo peržiūra",
+      "date": "2027-01-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/laisves-gyneju-dienai-pamineti-lietuvisko-kino-filmo-perziura-2027-01-13",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
+    },
+    {
+      "title": "Sausio 13-osios minėjimas Lapėse",
+      "date": "2027-01-13",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/sausio-13-osios-minejimas-lapese-2027-01-13",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
     },
     {
       "title": "RYTDIENOS ŠVIESOS VILTYS",
@@ -476,9 +497,23 @@
       "category": "Kinas"
     },
     {
+      "title": "Ekskursija-žaidimas „Laikinoji sostinė“",
+      "date": "2027-01-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-zaidimas-laikinoji-sostine-2027-01-17",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
+    },
+    {
       "title": "Spektaklis vaikams I APIE DRAUGYSTĘ",
       "date": "2027-01-17",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-vaikams-i-apie-draugyste-2027-01-17",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Spektaklis „Prarastas rojus“",
+      "date": "2027-01-17",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-prarastas-rojus-2027-01-17",
       "source": "Kaunas Pilnas",
       "category": "Scena"
     },
@@ -595,6 +630,13 @@
       "category": "Kiti"
     },
     {
+      "title": "Orientacinis žaidimas „Kauno burtininkas“",
+      "date": "2027-01-24",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/orientacinis-zaidimas-kauno-burtininkas-2027-01-24",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
       "title": "„Kakė Makė ir magiška kelionė“",
       "date": "2027-01-24",
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/kake-make-ir-magiska-kelione-2027-01-24",
@@ -691,12 +733,47 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-randor-kvit-arba-kas-gudresnis-2027-01-29",
       "source": "Kaunas Pilnas",
       "category": "Scena"
+    },
+    {
+      "title": "Ekskursijos KMM",
+      "date": "2027-01-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-30",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
+      "date": "2027-01-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-30",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
+      "date": "2027-01-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2027-01-30",
+      "source": "Kaunas Pilnas",
+      "category": "Ekskursijos"
+    },
+    {
+      "title": "DIALOGAS BE ŽODŽIŲ",
+      "date": "2027-01-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/dialogas-be-zodziu-2027-01-30",
+      "source": "Kaunas Pilnas",
+      "category": "Kiti"
+    },
+    {
+      "title": "GRUPĖS BELKANTO KONCERTAS NEVERONYSE",
+      "date": "2027-01-30",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-belkanto-koncertas-neveronyse-2027-01-30",
+      "source": "Kaunas Pilnas",
+      "category": "Muzika"
     }
   ],
   "air_quality": {
-    "index": 15,
-    "status": "Puiki",
-    "description": "Oras švarus, galite drąsiai vėdinti namus.",
+    "index": 28,
+    "status": "Gera",
+    "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
   }
 }
