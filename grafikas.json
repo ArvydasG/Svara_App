@@ -34,7 +34,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -56,89 +56,8 @@
       "date": "Naujausia"
     }
   ],
-  "events": [
-    {
-      "title": "Informacija apie bibliotekos darbo laiką švenčių laikotarpiu",
-      "url": "https://kaunobiblioteka.lt/informacija-apie-bibliotekos-darbo-laika-svenciu-laikotarpiu-2",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
-      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Simonos Griniūtės paroda „triukshhmas“",
-      "url": "https://kaunobiblioteka.lt/simonos-griniutes-paroda-triukshhmas",
-      "date": "2026-12-31",
-      "source": "Biblioteka"
-    },
-    {
-      "title": "Knygų klubas jaunimui",
-      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-2",
-      "date": "Aktualu",
-      "source": "Biblioteka"
-    }
-  ],
+  "events": [],
   "kaunas_events": [
-    {
-      "title": "LAIMINGŲ NAUJŲJŲ METŲ!",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/laimingu-naujuju-metu-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "PAPILDOMAS NAUJAMETIS KONCERTAS Vienos valso ritmu",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/papildomas-naujametis-koncertas-vienos-valso-ritmu-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Naujųjų metų koncertas gyvai iš Berlyno filharmonijos",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/naujuju-metu-koncertas-gyvai-is-berlyno-filharmonijos-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "NAUJAMETIS KONCERTAS Vienos valso ritmu",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/naujametis-koncertas-vienos-valso-ritmu-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "Magiškas Naujųjų metų sutikimas su Merūnu Vitulskiu ir Mantu Wizard | Kauno OAZĖ",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/magiskas-naujuju-metu-sutikimas-su-merunu-vitulskiu-ir-mantu-wizard-kauno-oaze-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Naujieji kine: „Amerikos grožybės“",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/naujieji-kine-amerikos-grozybes-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "NAUJAMETINIS KONCERTAS „Šventė su gražiausia pasaulio muzika“",
-      "date": "2026-12-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/naujametinis-koncertas-svente-su-graziausia-pasaulio-muzika-2026-12-31",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
     {
       "title": "URBAN ornitostogos: paukščių stebėjimo turas Santakoje",
       "date": "2027-01-02",
@@ -768,12 +687,40 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-belkanto-koncertas-neveronyse-2027-01-30",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
+    },
+    {
+      "title": "DOMINO teatro spektaklis „Kakė Makė ir didžiausias lobis“",
+      "date": "2027-01-31",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-spektaklis-kake-make-ir-didziausias-lobis-2027-01-31",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "GAJA MARA | spektaklis besilaukiančioms ir vaikams iki 3 m.",
+      "date": "2027-01-31",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/gaja-mara-spektaklis-besilaukiancioms-ir-vaikams-iki-3-m-2027-01-31",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "DOMINO teatro komedija „Sumauta Dovana“",
+      "date": "2027-01-31",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-sumauta-dovana-2027-01-31",
+      "source": "Kaunas Pilnas",
+      "category": "Scena"
+    },
+    {
+      "title": "Romuvos kinoteka: „Pano labirintas“",
+      "date": "2027-01-31",
+      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/romuvos-kinoteka-pano-labirintas-2027-01-31",
+      "source": "Kaunas Pilnas",
+      "category": "Kinas"
     }
   ],
   "air_quality": {
-    "index": 28,
-    "status": "Gera",
-    "description": "Oro kokybė gera, tinkama lauko veikloms.",
+    "index": 20,
+    "status": "Puiki",
+    "description": "Oras švarus, galite drąsiai vėdinti namus.",
     "station": "Noreikiškės"
   }
 }
