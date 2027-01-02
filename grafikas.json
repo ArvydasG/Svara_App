@@ -34,7 +34,7 @@
       "hasRealDates": true
     }
   ],
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "neighborhood_works": [
     {
       "title": "Bitininkų g. rekonstrukcija",
@@ -56,15 +56,39 @@
       "date": "Naujausia"
     }
   ],
-  "events": [],
-  "kaunas_events": [
+  "events": [
     {
-      "title": "URBAN ornitostogos: paukščių stebėjimo turas Santakoje",
-      "date": "2027-01-02",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/urban-ornitostogos-pauksciu-stebejimo-turas-santakoje-2027-01-02",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
+      "title": "Daliaus Virbicko tapybos paroda „Tikrumo jėga“",
+      "url": "https://kaunobiblioteka.lt/daliaus-virbicko-tapybos-paroda-tikrumo-jega",
+      "date": "2027-01-09",
+      "source": "Biblioteka"
     },
+    {
+      "title": "Protų mūšis „IQ kovos“",
+      "url": "https://kaunobiblioteka.lt/protu-musis-iq-kovos",
+      "date": "2027-01-14",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Knygų klubas jaunimui",
+      "url": "https://kaunobiblioteka.lt/knygu-klubas-jaunimui-3",
+      "date": "2027-01-13",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Individualios ir grupinės skaitmeninio raštingumo konsultacijos",
+      "url": "https://kaunobiblioteka.lt/individualios-ir-grupines-skaitmeninio-rastingumo-konsultacijos-13",
+      "date": "Aktualu",
+      "source": "Biblioteka"
+    },
+    {
+      "title": "Kauno kolegijos studentų darbų iš odos paroda „Išsaugotas…",
+      "url": "https://kaunobiblioteka.lt/kauno-kolegijos-studentu-darbu-is-odos-paroda-issaugotas-laikas",
+      "date": "2027-01-30",
+      "source": "Biblioteka"
+    }
+  ],
+  "kaunas_events": [
     {
       "title": "Ekskursijos KMM",
       "date": "2027-01-02",
@@ -631,96 +655,12 @@
       "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/2027-m-pavasario-koncertu-abonementas-2027-01-29",
       "source": "Kaunas Pilnas",
       "category": "Muzika"
-    },
-    {
-      "title": "SKAMBANTI EUROPA I",
-      "date": "2027-01-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/skambanti-europa-i-2027-01-29",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "Domino teatro premjera – komedija „BERNVAKARIS“!",
-      "date": "2027-01-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-premjera-komedija-bernvakaris-2027-01-29",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Spektaklis „RANDOR KVIT ARBA KAS GUDRESNIS?“",
-      "date": "2027-01-29",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/spektaklis-randor-kvit-arba-kas-gudresnis-2027-01-29",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Ekskursijos KMM",
-      "date": "2027-01-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursijos-kmm-2027-01-30",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Ekskursija Pažaislio kamaldulių vienuolyne",
-      "date": "2027-01-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-pazaislio-kamalduliu-vienuolyne-2027-01-30",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "Ekskursija po ekspoziciją „Estrada. Svajonės kaina“",
-      "date": "2027-01-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/ekskursija-po-ekspozicija-estrada-svajones-kaina-2027-01-30",
-      "source": "Kaunas Pilnas",
-      "category": "Ekskursijos"
-    },
-    {
-      "title": "DIALOGAS BE ŽODŽIŲ",
-      "date": "2027-01-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/dialogas-be-zodziu-2027-01-30",
-      "source": "Kaunas Pilnas",
-      "category": "Kiti"
-    },
-    {
-      "title": "GRUPĖS BELKANTO KONCERTAS NEVERONYSE",
-      "date": "2027-01-30",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/grupes-belkanto-koncertas-neveronyse-2027-01-30",
-      "source": "Kaunas Pilnas",
-      "category": "Muzika"
-    },
-    {
-      "title": "DOMINO teatro spektaklis „Kakė Makė ir didžiausias lobis“",
-      "date": "2027-01-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-spektaklis-kake-make-ir-didziausias-lobis-2027-01-31",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "GAJA MARA | spektaklis besilaukiančioms ir vaikams iki 3 m.",
-      "date": "2027-01-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/gaja-mara-spektaklis-besilaukiancioms-ir-vaikams-iki-3-m-2027-01-31",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "DOMINO teatro komedija „Sumauta Dovana“",
-      "date": "2027-01-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/domino-teatro-komedija-sumauta-dovana-2027-01-31",
-      "source": "Kaunas Pilnas",
-      "category": "Scena"
-    },
-    {
-      "title": "Romuvos kinoteka: „Pano labirintas“",
-      "date": "2027-01-31",
-      "url": "https://kaunaspilnasrenginiu.lt/lt/renginiai/romuvos-kinoteka-pano-labirintas-2027-01-31",
-      "source": "Kaunas Pilnas",
-      "category": "Kinas"
     }
   ],
   "air_quality": {
-    "index": 20,
-    "status": "Puiki",
-    "description": "Oras švarus, galite drąsiai vėdinti namus.",
+    "index": 21,
+    "status": "Gera",
+    "description": "Oro kokybė gera, tinkama lauko veikloms.",
     "station": "Noreikiškės"
   }
 }
